@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Text Encryption Web App</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a2e0f1f5a0.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="container">
+    <h2>🔐 Text Encryption Web App</h2>
+    <textarea id="textInput" placeholder="Enter text here..."></textarea>
+    <textarea id="textOutput" placeholder="Result will appear here..." readonly></textarea>
+    <div class="buttons">
+      <button onclick="encryptText()"><i class="fas fa-lock"></i> Encrypt</button>
+      <button onclick="decryptText()"><i class="fas fa-unlock"></i> Decrypt</button>
+      <button onclick="copyText()"><i class="fas fa-copy"></i> Copy</button>
+      <button onclick="resetFields()"><i class="fas fa-redo"></i> Reset</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
